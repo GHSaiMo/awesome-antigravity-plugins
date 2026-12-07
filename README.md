@@ -53,6 +53,7 @@
 - **[Antigravity Doc Preview](https://github.com/Cl-Ask47/antigravity-doc-preview)** — Preview PDF, Word, PowerPoint, and Excel documents directly inside the Antigravity sidecar and inline chat.
 - **[Antigravity Pulse](https://github.com/yangyu2004/antigravity-pulse)** — Inline chat step cards, lifecycle stall detector, and real-time token throughput & quota dashboard.
 - **[Antigravity Inline Editor](https://github.com/mustafaakben/antigravity-inline-editor)** — Unofficial inline Edits tab for Antigravity Desktop with autosave, find & replace, comment, and quote actions.
+- **[agy-plugins: peek & open-file](https://github.com/kadaliao/agy-plugins)** — A preview pane for the `agy` CLI, split beside it in herdr or tmux: `peek` shows the images the agent reads, screenshots and pasted pictures (kitty graphics); `open-file` follows the files it reads and edits, highlighted with bat at the lines involved, and adds an `/open-file` skill. Uses `Hooks`, `Skill` and `Rules`.
 
 ---
 
@@ -73,6 +74,7 @@
 - **[AGY Lens](https://github.com/xukp20/agy-lens)** — Local-first Desktop telemetry sidecar featuring a prompt cache observatory, long-context cost analytics, and a daily activity heatmap.
 - **[Antigravity Status Monitor](https://github.com/rimenine/antigravity-status-monitor)** — Real-time Sidecar tracking agent phases, Lifecycle Hooks, and upstream reachability to distinguish active work from silent hangs.
 - **[ag-vario](https://github.com/Staaaying/ag-vario)** — Zero-dependency, read-only macOS HUD for Antigravity 2.0 Desktop showing per-pane composer cards (session tokens, 5-category context breakdown, subagents across 2/3/4+ split panes) alongside titlebar `5h`/`7d` quota rings and a 30-day usage heatmap, with verified backup and lossless restore. `macOS` `Desktop HUD`
+- **[agy-plugins: statusline](https://github.com/kadaliao/agy-plugins/tree/main/statusline)** — Two-row `agy` CLI `statusLine` (Node.js): model and effort, Git, context bar, in/out tokens, prompt cache share, output speed estimated from the transcript, quota for the current model family, and cost. A `SessionStart` hook sets it up in `settings.json` and leaves a user's own command alone.
 
 ---
 
