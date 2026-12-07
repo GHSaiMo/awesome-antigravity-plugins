@@ -53,6 +53,7 @@
 - **[Antigravity Doc Preview](https://github.com/Cl-Ask47/antigravity-doc-preview)** — 在 Antigravity 侧边栏与内联聊天中直接预览 PDF、Word、PowerPoint 和 Excel 文档。
 - **[Antigravity Pulse](https://github.com/yangyu2004/antigravity-pulse)** — 提供 Claude 风格内联步骤卡片、生命周期卡死监测与实时 Token 吞吐量仪表盘。
 - **[Antigravity Inline Editor](https://github.com/mustafaakben/antigravity-inline-editor)** — 为 Antigravity 桌面端提供带自动保存、查找替换、批注与引用功能的内联编辑标签页。
+- **[agy-plugins: peek & open-file](https://github.com/kadaliao/agy-plugins)** — `agy` CLI 的预览窗格，在 herdr 或 tmux 里分屏开在旁边：`peek` 显示 agent 读的图片、截图和粘贴的图（kitty 图形协议）；`open-file` 跟随 agent 读写的文件，用 bat 高亮到相关行，并提供 `/open-file` 技能。使用 `Hooks`、`Skill` 与 `Rules`。
 
 ---
 
@@ -73,6 +74,7 @@
 - **[AGY Lens](https://github.com/xukp20/agy-lens)** — 本地只读桌面端遥测 Sidecar，内置 Prompt 缓存观测台、长上下文成本分析与日历热力图。
 - **[Antigravity Status Monitor](https://github.com/rimenine/antigravity-status-monitor)** — 实时追踪 Agent 执行阶段、Lifecycle Hooks 与上游连通性的 Sidecar，快速区分正常思考与静默卡顿。
 - **[ag-vario](https://github.com/Staaaying/ag-vario)** — 面向 macOS Antigravity 2.0 桌面端的零依赖、纯只读观测 HUD：支持在 2/3/4 分屏各窗格输入栏独立展示会话 Token、5 类上下文构成与子代理状态，顶栏提供 `5h`/`7d` 额度圆环与 30 天用量热力图，自带原版备份与一键无损还原。`macOS` `Desktop HUD`
+- **[agy-plugins: statusline](https://github.com/kadaliao/agy-plugins/tree/main/statusline)** — 两行的 `agy` CLI `statusLine`（Node.js）：模型与推理强度、Git、上下文进度条、输入输出 Token、Prompt 缓存命中率、根据 transcript 估算的输出速度、当前模型系列的额度与花费。`SessionStart` hook 自动写入 `settings.json`，不覆盖用户自己的命令。
 
 ---
 
